@@ -1,3 +1,5 @@
+Welcome to the Artemis Cosmos examples page
+
 
 
 ### Table of Contents:
@@ -7,6 +9,13 @@
 -----------------
 # Communication with State
 -----------------
+
+> [!NOTE]
+> Required libraries
+>   
+>    1. artemis-sbs.sbs_utils
+>    1. artemis-sbs.legendarymissions.internal_comms
+
 This is an example of a communication conversation that saves the state of the conversation.
 
 Add the lifeforms Dude and Dudet to player ships by adding this code somewhere after the players ships are created.
