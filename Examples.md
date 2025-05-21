@@ -13,6 +13,7 @@ Welcome to the Artemis Cosmos examples page
 > [!NOTE]
 > Required libraries
 >   
+>    1. Artemis Cosmos v1.1.0 or greater 
 >    1. artemis-sbs.sbs_utils
 >    1. artemis-sbs.legendarymissions.internal_comms
 
